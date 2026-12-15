@@ -8,15 +8,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <style>
-/* Layout: dark editorial. One idea runs through the page: a green line, taken from the sweater stripes.
+/* Layout: dark editorial. One idea runs through the page: an orange line, taken from the sweater stripes.
    It signs the intro, fills the headlines, underlines hovered projects and grows down the left edge as you scroll. */
 :root {
-  --bg: #0c0e0b;
-  --surface: #141711;
-  --fg: #ece8dc;
-  --muted: #a4a392;
-  --accent: #a5bd72;
-  --rule: #2b2f25;
+  --bg: #0e0e10;
+  --surface: #18181b;
+  --fg: #f5f3ef;
+  --muted: #a3a1a0;
+  --accent: #fc4c02;
+  --rule: #2a2a2e;
   --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
   --font-body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
   --stripes: repeating-linear-gradient(to bottom, var(--fg) 0 0.17em, var(--accent) 0.17em 0.34em);
@@ -24,13 +24,13 @@
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    --bg: #eef0e7; --surface: #e3e6da; --fg: #151811; --muted: #565a4b;
-    --accent: #55692f; --rule: #c8ccbb; color-scheme: light;
+    --bg: #f7f5f2; --surface: #ece9e4; --fg: #141211; --muted: #5d5955;
+  --accent: #d63e00; --rule: #d7d3cc; color-scheme: light;
   }
 }
 :root[data-theme="light"] {
-  --bg: #eef0e7; --surface: #e3e6da; --fg: #151811; --muted: #565a4b;
-  --accent: #55692f; --rule: #c8ccbb; color-scheme: light;
+  --bg: #f7f5f2; --surface: #ece9e4; --fg: #141211; --muted: #5d5955;
+  --accent: #d63e00; --rule: #d7d3cc; color-scheme: light;
 }
 
 * { box-sizing: border-box; }
@@ -54,7 +54,7 @@ h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; le
 p { margin: 0; }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
 
-/* thread: one green line winds down the whole page and is drawn as you scroll */
+/* thread: one orange line winds down the whole page and is drawn as you scroll */
 main { position: relative; z-index: 1; }
 .thread { position: absolute; left: 0; top: 0; width: 100%; z-index: 0; pointer-events: none; overflow: visible; }
 .thread path { fill: none; stroke: var(--accent); stroke-linecap: round; stroke-linejoin: round; }
@@ -314,12 +314,12 @@ footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1.4re
     <p class="stage-hint">Drag to spin. Tap a card to open it.</p>
     <div class="scene">
       <div class="ring">
-      <a class="card" draggable="false" style="--i:0;--c1:#0f1a12;--c2:#24462c" href="#projects" aria-label="Posture Coach, Android · On-device AI"><svg viewBox="0 0 250 170" aria-hidden="true"><g fill="none" stroke="#8fd19e" stroke-width="3" stroke-linecap="round"><circle cx="125" cy="40" r="10"/><path d="M125 52v44M125 64l-24 22M125 64l22 22M125 96l-16 34M125 96l16 34"/></g></svg><span class="cap"><b>Posture Coach</b>Android · On-device AI</span></a>
+      <a class="card" draggable="false" style="--i:0;--c1:#1a0f08;--c2:#5a2308" href="#projects" aria-label="Posture Coach, Android · On-device AI"><svg viewBox="0 0 250 170" aria-hidden="true"><g fill="none" stroke="#ff8a4d" stroke-width="3" stroke-linecap="round"><circle cx="125" cy="40" r="10"/><path d="M125 52v44M125 64l-24 22M125 64l22 22M125 96l-16 34M125 96l16 34"/></g></svg><span class="cap"><b>Posture Coach</b>Android · On-device AI</span></a>
       <a class="card" draggable="false" style="--i:1;--c1:#05070f;--c2:#0c1a3a" href="#competitions" aria-label="NASA Space Apps, Low Earth Orbit"><svg viewBox="0 0 250 170" aria-hidden="true"><circle cx="125" cy="85" r="34" fill="#1d4f9c"/><ellipse cx="125" cy="85" rx="62" ry="14" fill="none" stroke="#9cc2ff" stroke-width="2" transform="rotate(-18 125 85)"/><circle cx="60" cy="40" r="2" fill="#fff"/><circle cx="190" cy="30" r="2" fill="#fff"/><circle cx="200" cy="120" r="2" fill="#fff"/></svg><span class="cap"><b>NASA Space Apps</b>Low Earth Orbit</span></a>
       <a class="card" draggable="false" style="--i:2;--c1:#0e1517;--c2:#134452" href="#projects" aria-label="Adofit, Health app"><svg viewBox="0 0 250 170" aria-hidden="true"><path d="M40 90h40l12-34 22 68 14-34h50" fill="none" stroke="#6fd6e8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="cap"><b>Adofit</b>Health app</span></a>
       <a class="card" draggable="false" style="--i:3;--c1:#1d0f14;--c2:#44182a" href="#competitions" aria-label="WePitch 2.0, 1st place · ThreadConnect"><svg viewBox="0 0 250 170" aria-hidden="true"><path d="M125 36l14 30 33 4-24 23 6 33-29-17-29 17 6-33-24-23 33-4z" fill="#f08fb0"/></svg><span class="cap"><b>WePitch 2.0</b>1st place · ThreadConnect</span></a>
       <a class="card" draggable="false" style="--i:4;--c1:#160f22;--c2:#34205c" href="#projects" aria-label="Viora AI, Fitness AI"><svg viewBox="0 0 250 170" aria-hidden="true"><path d="M125 36c5 30 25 40 55 45-30 5-50 15-55 45-5-30-25-40-55-45 30-5 50-15 55-45z" fill="#b79cf5"/></svg><span class="cap"><b>Viora AI</b>Fitness AI</span></a>
-      <a class="card" draggable="false" style="--i:5;--c1:#0d130e;--c2:#1d3321" href="#leadership" aria-label="Ad_olescence Labs, Co-founder"><svg viewBox="0 0 250 170" aria-hidden="true"><g fill="none" stroke="#9ad39f" stroke-width="3"><rect x="85" y="50" width="80" height="70" rx="4"/><path d="M85 75h80M110 50v70"/></g></svg><span class="cap"><b>Ad_olescence Labs</b>Co-founder</span></a>
+      <a class="card" draggable="false" style="--i:5;--c1:#141414;--c2:#2e2e33" href="#leadership" aria-label="Ad_olescence Labs, Co-founder"><svg viewBox="0 0 250 170" aria-hidden="true"><g fill="none" stroke="#ff8a4d" stroke-width="3"><rect x="85" y="50" width="80" height="70" rx="4"/><path d="M85 75h80M110 50v70"/></g></svg><span class="cap"><b>Ad_olescence Labs</b>Co-founder</span></a>
       <a class="card" draggable="false" style="--i:6;--c1:#09090c;--c2:#171722" href="#projects" aria-label="Digital Highlighter, Computer vision"><svg viewBox="0 0 250 170" aria-hidden="true"><rect x="60" y="48" width="130" height="14" fill="#555"/><rect x="60" y="76" width="90" height="14" fill="#f2e04d" opacity=".85"/><rect x="60" y="104" width="115" height="14" fill="#555"/></svg><span class="cap"><b>Digital Highlighter</b>Computer vision</span></a>
       <a class="card" draggable="false" style="--i:7;--c1:#1c1209;--c2:#40260a" href="#projects" aria-label="Spark 2026, TypeScript"><svg viewBox="0 0 250 170" aria-hidden="true"><path d="M135 30L90 95h32l-12 40 50-70h-34z" fill="#f2a64d"/></svg><span class="cap"><b>Spark 2026</b>TypeScript</span></a>
       </div>
@@ -440,6 +440,19 @@ footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1.4re
             <div class="links">
               <a href="https://adofit-build.vercel.app" target="_blank" rel="noopener">Open the live app</a>
               <a href="https://github.com/Aditya06vinod/APP-OFFBaLaNCeHQ" target="_blank" rel="noopener">Source on GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="p">
+          <div>
+            <h3><span>Running Heatmap 2.0</span></h3>
+            <p class="meta">Data visualisation · Python · Fork of moresamwilsonrunning's running-heatmap</p>
+          </div>
+          <div class="desc">
+            <p>Turns a Strava data export into one interactive heatmap of every run, with no Strava API needed. Switch between six layers: how often you ran each path, average pace, average heart rate, and steepness of the climbs and descents.</p>
+            <p class="tech">Python · Jupyter · Web Mercator and UTM projections</p>
+            <div class="links">
+              <a href="https://github.com/Aditya06vinod/running-heatmap-2.0" target="_blank" rel="noopener">Source on GitHub</a>
             </div>
           </div>
         </article>
