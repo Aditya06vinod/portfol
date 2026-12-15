@@ -224,7 +224,19 @@ section + section { border-top: 1px solid var(--rule); }
 @keyframes hmdraw { 0% { stroke-dashoffset: 1; } 45%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -1; } }
 .fx-scan { position: absolute; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, #fc4c02, transparent); animation: scan 3.4s ease-in-out infinite; }
 @keyframes scan { 0%, 100% { top: 8%; } 50% { top: 92%; } }
-@media (max-width: 52rem) { .fx-grid { grid-template-columns: minmax(0, 1fr); } .fx-stats { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 52rem) {
+  .fx-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .fx-in { grid-template-rows: 190px auto; }
+  .fx-stats { gap: .5rem; }
+  .fx-stat { padding: .7rem .75rem; font-size: .8rem; line-height: 1.3; }
+  .fx-stat b { font-size: 2.2rem; margin-bottom: .25rem; }
+  .fx-track { gap: 1.4rem; font-size: 1.7rem; }
+  .skills li.has-link .rl-head { min-height: 4.6rem; padding-right: 7.5rem; }
+  .rl-logo, .rl-logo.chip { top: 0; transform: none !important; }
+  .rl-logo { width: 56px; height: 56px; }
+  .rl-logo.wide { width: 96px; }
+  .rl-logo.chip { width: 70px; padding: 7px 8px; }
+}
 @media (prefers-reduced-motion: reduce) { .fx-track, .fx, .ecg-wrap, .fx-art svg.heart, .orb-ring, .orb-core, .orbit, .hm path, .fx-scan { animation: none; } .hm path { stroke-dashoffset: 0; } }
 .p { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 1rem 2rem; padding-block: 2.2rem; border-top: 1px solid var(--rule); transition: padding-left .35s cubic-bezier(.2,.7,.2,1), background-color .3s; }
 .p:last-child { border-bottom: 1px solid var(--rule); }
