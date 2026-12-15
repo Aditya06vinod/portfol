@@ -201,7 +201,7 @@ section + section { border-top: 1px solid var(--rule); }
 .contact p { max-width: 30rem; color: var(--muted); }
 .talk { display: inline-block; margin-top: 1.6rem; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.6rem, 9vw, 6.4rem); line-height: 0.95; letter-spacing: -0.045em; text-transform: uppercase; text-decoration: none; padding-bottom: 0.08em; color: var(--fg); }
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
-  .talk { color: transparent; background-image: var(--stripes); -webkit-background-clip: text; background-clip: text; }
+  .talk { color: transparent; background-image: repeating-linear-gradient(to bottom, #f5f3ef 0 0.17em, #7fa04a 0.17em 0.34em); -webkit-background-clip: text; background-clip: text; }
 }
 .talk:hover { filter: brightness(1.15); }
 .contact .cta { margin-top: 1.4rem; }
