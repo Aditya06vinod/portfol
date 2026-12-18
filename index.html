@@ -464,10 +464,7 @@ footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1.4re
             <p class="meta">Android · On-device AI</p>
           </div>
           <div class="desc">
-            <p>An Android app that works as a personal gym coach. It analyzes your exercise form in real time through the phone camera and gives instant spoken feedback, with no trainer needed.</p>
-            <p>It uses a dual-layer AI design. ML Kit Pose Detection runs entirely on the device at 60fps, tracking 33 body landmarks and calculating joint angles for instant form corrections, with zero latency and zero API calls. A Gemini Vision model steps in only at biomechanically critical moments, such as the bottom of a squat or the lowest point of a push-up, and delivers natural-language coaching through text-to-speech.</p>
-            <p>It supports six exercises (squats, push-ups, lunges, plank, overhead press and deadlift) with automatic rep counting, a voice assistant for questions mid-workout, and smart API throttling that keeps usage within free-tier limits.</p>
-            <p><strong>What makes it novel.</strong> Joint-angle thresholds act as biomechanical event detectors that decide when to call the vision model. That cuts redundant API calls while keeping the analysis sharpest at the moments that matter. This approach is being explored for a provisional patent filing.</p>
+            <p>An Android gym coach that checks your exercise form in real time through the phone camera and speaks corrections as you move. ML Kit pose tracking runs on the device for instant feedback, and Gemini Vision steps in only at key moments like the bottom of a squat. It counts reps across six exercises and is being explored for a provisional patent.</p>
             <p class="tech">Kotlin · Jetpack Compose · CameraX · ML Kit · Gemini API · Retrofit · Android TTS</p>
           </div>
         </article>
@@ -477,7 +474,8 @@ footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1.4re
             <p class="meta">Health app · TypeScript</p>
           </div>
           <div class="desc">
-            <p>The final build of a health app, deployed and running on the web.</p>
+            <p>The final build of a health app, deployed and running on the web. The same repository also holds a React Native app and an Android project for the mobile versions.</p>
+            <p class="tech">TypeScript · Vite · Tailwind CSS · shadcn/ui · Vitest · React Native · Vercel</p>
             <div class="links">
               <a href="https://adofit-build.vercel.app" target="_blank" rel="noopener">Open the live app</a>
               <a href="https://github.com/Aditya06vinod/APP-OFFBaLaNCeHQ" target="_blank" rel="noopener">Source on GitHub</a>
@@ -504,9 +502,9 @@ footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1.4re
             <p class="meta">Fitness AI · TypeScript</p>
           </div>
           <div class="desc">
-            <p>An AI fitness assistant with a live web version.</p>
+            <p>An AI-powered health, fitness and diet companion. A Gemini Vision food scanner identifies meals from photos and logs calories, a MediaPipe pose coach gives real-time feedback on exercise form, and the app also builds workout and diet plans, a sleep schedule, and supports voice logging for meals and routines.</p>
+            <p class="tech">React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui · Gemini API · MediaPipe Pose · Recharts · React Router · Vercel</p>
             <div class="links">
-              <a href="https://viorafitness.vercel.app/welcome" target="_blank" rel="noopener">Open the live app</a>
               <a href="https://github.com/Aditya06vinod/VIORA-AI" target="_blank" rel="noopener">Source on GitHub</a>
             </div>
           </div>
@@ -520,18 +518,6 @@ footer { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1.4re
             <p>A computer vision micro-project built with two teammates as part of a workshop. It detects a specific neon-coloured object and tracks its movement to draw on the screen in real time, a practical use of object detection and motion tracking.</p>
             <p>We learned colour detection and masking, real-time video processing, motion tracking and drawing dynamic overlays.</p>
             <p class="tech">Python · OpenCV (cv2.inRange, cv2.line)</p>
-          </div>
-        </article>
-        <article class="p">
-          <div>
-            <h3><span>Spark 2026</span></h3>
-            <p class="meta">TypeScript · November 2026</p>
-          </div>
-          <div class="desc">
-            <p>A new TypeScript build started in November 2026.</p>
-            <div class="links">
-              <a href="https://github.com/Aditya06vinod/SPARK-2026" target="_blank" rel="noopener">Source on GitHub</a>
-            </div>
           </div>
         </article>
       </div>
